@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{BC8C9322-9529-4568-8E4E-3D170BC8C3F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HotkeyFinder.Core", "src\HotkeyFinder.Core\HotkeyFinder.Core.csproj", "{F760B17A-F004-4A25-943D-C5A5E6E8782A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{212ABBF5-8D23-42DF-BF6D-AB6991B51FE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HotkeyFinder.Tests", "tests\HotkeyFinder.Tests\HotkeyFinder.Tests.csproj", "{AB3625F9-9A9A-4A79-974D-F9C14658EB9C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F760B17A-F004-4A25-943D-C5A5E6E8782A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F760B17A-F004-4A25-943D-C5A5E6E8782A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F760B17A-F004-4A25-943D-C5A5E6E8782A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F760B17A-F004-4A25-943D-C5A5E6E8782A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AB3625F9-9A9A-4A79-974D-F9C14658EB9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB3625F9-9A9A-4A79-974D-F9C14658EB9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB3625F9-9A9A-4A79-974D-F9C14658EB9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB3625F9-9A9A-4A79-974D-F9C14658EB9C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F760B17A-F004-4A25-943D-C5A5E6E8782A} = {BC8C9322-9529-4568-8E4E-3D170BC8C3F2}
+		{AB3625F9-9A9A-4A79-974D-F9C14658EB9C} = {212ABBF5-8D23-42DF-BF6D-AB6991B51FE5}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,51 @@
+name: build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Unit tests
+        run: dotnet test tests/HotkeyFinder.Tests
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Build everything
+        run: dotnet build HotkeyFinder.sln -c Release
+      - name: Unit tests on Windows
+        run: dotnet test tests/HotkeyFinder.Tests -c Release
+      - name: Publish
+        run: dotnet publish src/HotkeyFinder/HotkeyFinder.csproj -c Release -r win-x64 --self-contained false -o publish
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hotkey-finder-win-x64
+          path: publish
+
+  smoke-test:
+    # Runs the real app on a real Windows machine. Hosted runners have no
+    # interactive user, so a failure here is reported but does not block.
+    runs-on: windows-latest
+    needs: windows
+    continue-on-error: true
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: hotkey-finder-win-x64
+          path: app
+      - name: Run
+        shell: pwsh
+        run: |
+          app\HotkeyFinder.exe --report report.txt | Out-Null
+          Get-Content report.txt

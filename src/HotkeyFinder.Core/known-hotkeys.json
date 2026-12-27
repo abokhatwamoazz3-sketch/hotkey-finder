@@ -1,0 +1,524 @@
+[
+ {
+  "keys": "Win+A",
+  "owner": "Windows",
+  "action": "open Action Center / Quick Settings",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Shift+A",
+  "owner": "Windows",
+  "action": "focus a Windows tip",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Alt+B",
+  "owner": "Windows",
+  "action": "turn HDR on or off",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+C",
+  "owner": "Windows",
+  "action": "open Copilot or search",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Alt+D",
+  "owner": "Windows",
+  "action": "show date and time on the desktop",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Alt+Down",
+  "owner": "Windows",
+  "action": "snap window to the bottom half",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Alt+H",
+  "owner": "Windows",
+  "action": "voice typing keyboard focus",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Alt+K",
+  "owner": "Windows",
+  "action": "mute the microphone in supported apps",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Alt+Up",
+  "owner": "Windows",
+  "action": "snap window to the top half",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Comma",
+  "owner": "Windows",
+  "action": "peek at the desktop",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Ctrl+C",
+  "owner": "Windows",
+  "action": "color filters",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Ctrl+Enter",
+  "owner": "Windows",
+  "action": "open Narrator",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Ctrl+F",
+  "owner": "Windows",
+  "action": "search for network devices",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Ctrl+Q",
+  "owner": "Windows",
+  "action": "open Quick Assist",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Ctrl+Shift+B",
+  "owner": "Windows",
+  "action": "wake the device when the screen is blank",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Ctrl+Space",
+  "owner": "Windows",
+  "action": "previous input language",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Ctrl+V",
+  "owner": "Windows",
+  "action": "sound output quick settings",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+D",
+  "owner": "Windows",
+  "action": "show the desktop",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Down",
+  "owner": "Windows",
+  "action": "minimize the window",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+E",
+  "owner": "Windows",
+  "action": "open File Explorer",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Esc",
+  "owner": "Windows",
+  "action": "close Magnifier",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+F",
+  "owner": "Windows",
+  "action": "open Feedback Hub",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+/",
+  "owner": "Windows",
+  "action": "IME reconversion",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+G",
+  "owner": "Windows",
+  "action": "open Game Bar",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+H",
+  "owner": "Windows",
+  "action": "voice typing",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Home",
+  "owner": "Windows",
+  "action": "minimize all but the active window",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+I",
+  "owner": "Windows",
+  "action": "open Settings",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+J",
+  "owner": "Windows",
+  "action": "open Recall",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+K",
+  "owner": "Windows",
+  "action": "Cast",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+L",
+  "owner": "Windows",
+  "action": "lock the PC",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Left",
+  "owner": "Windows",
+  "action": "snap window left",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+M",
+  "owner": "Windows",
+  "action": "minimize all windows",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Minus",
+  "owner": "Windows",
+  "action": "Magnifier zoom out",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+N",
+  "owner": "Windows",
+  "action": "notifications and calendar",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+O",
+  "owner": "Windows",
+  "action": "lock screen rotation",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+P",
+  "owner": "Windows",
+  "action": "project to a screen",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Pause",
+  "owner": "Windows",
+  "action": "About page in Settings",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Period",
+  "owner": "Windows",
+  "action": "emoji panel",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Semicolon",
+  "owner": "Windows",
+  "action": "emoji panel",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Plus",
+  "owner": "Windows",
+  "action": "Magnifier zoom in",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+PrintScreen",
+  "owner": "Windows",
+  "action": "save a screenshot",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Q",
+  "owner": "Windows",
+  "action": "open search",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+R",
+  "owner": "Windows",
+  "action": "open Run",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Right",
+  "owner": "Windows",
+  "action": "snap window right",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+S",
+  "owner": "Windows",
+  "action": "open search",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Shift+Down",
+  "owner": "Windows",
+  "action": "restore a snapped window",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Shift+Enter",
+  "owner": "Windows",
+  "action": "full screen for a Store app",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Shift+Left",
+  "owner": "Windows",
+  "action": "move window to the left monitor",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Shift+M",
+  "owner": "Windows",
+  "action": "restore minimized windows",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Shift+R",
+  "owner": "Windows",
+  "action": "record a screen region",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Shift+Right",
+  "owner": "Windows",
+  "action": "move window to the right monitor",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Shift+S",
+  "owner": "Windows",
+  "action": "screenshot a region",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Shift+T",
+  "owner": "Windows",
+  "action": "copy text from the screen, or cycle the taskbar backward",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Shift+Space",
+  "owner": "Windows",
+  "action": "previous input language",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Shift+Up",
+  "owner": "Windows",
+  "action": "stretch window top to bottom",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Shift+V",
+  "owner": "Windows",
+  "action": "cycle notifications",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Space",
+  "owner": "Windows",
+  "action": "next input language",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Tab",
+  "owner": "Windows",
+  "action": "Task View",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+U",
+  "owner": "Windows",
+  "action": "Accessibility settings",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Up",
+  "owner": "Windows",
+  "action": "maximize the window",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+V",
+  "owner": "Windows",
+  "action": "clipboard history",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+W",
+  "owner": "Windows",
+  "action": "Widgets",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+X",
+  "owner": "Windows",
+  "action": "Quick Link menu",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Y",
+  "owner": "Windows",
+  "action": "Mixed Reality input",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Z",
+  "owner": "Windows",
+  "action": "snap layouts",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+B",
+  "owner": "Windows",
+  "action": "focus the notification area",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+T",
+  "owner": "Windows",
+  "action": "cycle taskbar apps",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+{0-9}",
+  "owner": "Windows",
+  "action": "open pinned taskbar app",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Shift+{0-9}",
+  "owner": "Windows",
+  "action": "new window of pinned taskbar app",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Ctrl+{0-9}",
+  "owner": "Windows",
+  "action": "last window of pinned taskbar app",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Alt+{0-9}",
+  "owner": "Windows",
+  "action": "jump list of pinned taskbar app",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Ctrl+Shift+{0-9}",
+  "owner": "Windows",
+  "action": "pinned taskbar app as administrator",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Ctrl+D",
+  "owner": "Windows",
+  "action": "new virtual desktop",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Ctrl+Right",
+  "owner": "Windows",
+  "action": "next virtual desktop",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Ctrl+Left",
+  "owner": "Windows",
+  "action": "previous virtual desktop",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Ctrl+F4",
+  "owner": "Windows",
+  "action": "close virtual desktop",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Ctrl+Shift+Esc",
+  "owner": "Windows",
+  "action": "open Task Manager",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Alt+Tab",
+  "owner": "Windows",
+  "action": "switch windows",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Ctrl+Alt+Delete",
+  "owner": "Windows",
+  "action": "security screen",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "PrintScreen",
+  "owner": "Windows",
+  "action": "screenshot (Snipping Tool, can be turned off)",
+  "source": "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
+ },
+ {
+  "keys": "Win+Shift+C",
+  "owner": "PowerToys",
+  "action": "Color Picker",
+  "source": "https://learn.microsoft.com/en-us/windows/powertoys/color-picker",
+  "process": "PowerToys"
+ },
+ {
+  "keys": "Win+Ctrl+T",
+  "owner": "PowerToys",
+  "action": "Always On Top",
+  "source": "https://learn.microsoft.com/en-us/windows/powertoys/always-on-top",
+  "process": "PowerToys"
+ },
+ {
+  "keys": "Win+Shift+T",
+  "owner": "PowerToys",
+  "action": "Text Extractor",
+  "source": "https://learn.microsoft.com/en-us/windows/powertoys/text-extractor",
+  "process": "PowerToys"
+ },
+ {
+  "keys": "Alt+Space",
+  "owner": "PowerToys",
+  "action": "PowerToys Run",
+  "source": "https://learn.microsoft.com/en-us/windows/powertoys/run",
+  "process": "PowerToys"
+ },
+ {
+  "keys": "Win+Shift+/",
+  "owner": "PowerToys",
+  "action": "Shortcut Guide",
+  "source": "https://learn.microsoft.com/en-us/windows/powertoys/shortcut-guide",
+  "process": "PowerToys"
+ },
+ {
+  "keys": "Win+Alt+Space",
+  "owner": "PowerToys",
+  "action": "Command Palette",
+  "source": "https://learn.microsoft.com/en-us/windows/powertoys/command-palette/overview",
+  "process": "PowerToys"
+ }
+]

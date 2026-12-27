@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>HotkeyFinder</AssemblyName>
+    <Version>0.1.0</Version>
+  </PropertyGroup>
+  <!-- The normal Windows Forms setup. Every Microsoft .NET SDK has it. -->
+  <PropertyGroup Condition="Exists('$(MSBuildSDKsPath)/Microsoft.NET.Sdk.WindowsDesktop/targets/Microsoft.NET.Sdk.WindowsDesktop.targets')">
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <!-- Linux distribution SDKs (Ubuntu's dotnet-sdk-8.0) leave the Windows Desktop SDK out;
+       referencing the Windows Forms framework directly still compiles the app there. -->
+  <ItemGroup Condition="!Exists('$(MSBuildSDKsPath)/Microsoft.NET.Sdk.WindowsDesktop/targets/Microsoft.NET.Sdk.WindowsDesktop.targets')">
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App.WindowsForms" />
+    <Using Include="System.Windows.Forms" />
+    <Using Include="System.Drawing" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\HotkeyFinder.Core\HotkeyFinder.Core.csproj" />
+  </ItemGroup>
+</Project>
